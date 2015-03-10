@@ -3,7 +3,7 @@
 ***
 
 * Hardware
-  * Bill Acceptor(s)
+  * [Bill Acceptor(s)](Bill-Acceptor)
   * Printer
   * Screen
   * Motherboard
