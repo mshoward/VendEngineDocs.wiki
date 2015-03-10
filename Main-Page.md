@@ -4,13 +4,13 @@
 
 * Hardware
   * [Bill Acceptor(s)](Bill-Acceptor)
-  * Printer
-  * Screen
-  * Motherboard
-  * Network Interface?
+  * [Printers](Printers)
+  * [Screens](Screens)
+  * [Motherboards](Motherboards)
+  * [Network Interface?](Network-Interface)
 * Software
-  * TBE Console
-  * VendEngine Console
-  * Drivers
-  * Video Calls
-  * EMR?
+  * [TBE Console](One-Click-App)
+  * [VendEngine Console](One-Click-App)
+  * [Drivers](Drivers)
+  * [Video Calls](Video-Calls)
+  * [EMR?](EMR)
